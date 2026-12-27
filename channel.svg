@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 240" width="1080" height="240" role="img" aria-label="Alfonso Ramsés Umaña Domínguez · Physics and scientific computing">
 <defs>
- <linearGradient id="flow"><stop stop-color="#53a6ff" stop-opacity="0"/><stop offset=".27" stop-color="#53a6ff"/><stop offset=".55" stop-color="#59f2d2"/><stop offset="1" stop-color="#588aff"/></linearGradient>
+ <linearGradient id="flow" gradientUnits="userSpaceOnUse" x1="540" y1="120" x2="1100" y2="120"><stop stop-color="#53a6ff" stop-opacity="0"/><stop offset=".27" stop-color="#53a6ff"/><stop offset=".55" stop-color="#59f2d2"/><stop offset="1" stop-color="#588aff"/></linearGradient>
 </defs>
 <rect width="1080" height="240" rx="16" fill="#09182b"/>
 <g fill="none" stroke="url(#flow)" stroke-width="2.1">
@@ -27,7 +27,7 @@
 <path d="M540 220 C690 220 690 152 810 152 S945 220 1100 220" opacity="0.48"/>
 </g>
 <g font-family="DejaVu Sans, sans-serif">
-<text x="42" y="65" font-size="18" letter-spacing="3" fill="#67e8d3">PHYSICS  /  UNAM</text>
+<text x="42" y="65" font-size="18" letter-spacing="3" fill="#67e8d3">UNAM  /  MÉXICO</text>
 <text x="40" y="127" font-size="40" font-weight="bold" fill="#f5faff">Alfonso Ramsés</text>
 <text x="40" y="179" font-size="40" font-weight="bold" fill="#f5faff">Umaña Domínguez</text>
 </g>
