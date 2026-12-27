@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 240" width="1080" height="240" role="img" aria-label="Alfonso Ramsés Umaña Domínguez · Physics and scientific computing">
+<defs>
+ <linearGradient id="flow"><stop stop-color="#53a6ff" stop-opacity="0"/><stop offset=".27" stop-color="#53a6ff"/><stop offset=".55" stop-color="#59f2d2"/><stop offset="1" stop-color="#588aff"/></linearGradient>
+</defs>
+<rect width="1080" height="240" rx="16" fill="#09182b"/>
+<g fill="none" stroke="url(#flow)" stroke-width="2.1">
+<path d="M540 20 C690 20 690 88 810 88 S945 20 1100 20" opacity="0.48"/>
+<path d="M540 30 C690 30 690 91.2 810 91.2 S945 30 1100 30" opacity="0.53"/>
+<path d="M540 40 C690 40 690 94.4 810 94.4 S945 40 1100 40" opacity="0.58"/>
+<path d="M540 50 C690 50 690 97.6 810 97.6 S945 50 1100 50" opacity="0.64"/>
+<path d="M540 60 C690 60 690 100.8 810 100.8 S945 60 1100 60" opacity="0.69"/>
+<path d="M540 70 C690 70 690 104 810 104 S945 70 1100 70" opacity="0.74"/>
+<path d="M540 80 C690 80 690 107.2 810 107.2 S945 80 1100 80" opacity="0.79"/>
+<path d="M540 90 C690 90 690 110.4 810 110.4 S945 90 1100 90" opacity="0.84"/>
+<path d="M540 100 C690 100 690 113.6 810 113.6 S945 100 1100 100" opacity="0.90"/>
+<path d="M540 110 C690 110 690 116.8 810 116.8 S945 110 1100 110" opacity="0.95"/>
+<path d="M540 120 C690 120 690 120 810 120 S945 120 1100 120" opacity="1.00"/>
+<path d="M540 130 C690 130 690 123.2 810 123.2 S945 130 1100 130" opacity="0.95"/>
+<path d="M540 140 C690 140 690 126.4 810 126.4 S945 140 1100 140" opacity="0.90"/>
+<path d="M540 150 C690 150 690 129.6 810 129.6 S945 150 1100 150" opacity="0.84"/>
+<path d="M540 160 C690 160 690 132.8 810 132.8 S945 160 1100 160" opacity="0.79"/>
+<path d="M540 170 C690 170 690 136 810 136 S945 170 1100 170" opacity="0.74"/>
+<path d="M540 180 C690 180 690 139.2 810 139.2 S945 180 1100 180" opacity="0.69"/>
+<path d="M540 190 C690 190 690 142.4 810 142.4 S945 190 1100 190" opacity="0.64"/>
+<path d="M540 200 C690 200 690 145.6 810 145.6 S945 200 1100 200" opacity="0.58"/>
+<path d="M540 210 C690 210 690 148.8 810 148.8 S945 210 1100 210" opacity="0.53"/>
+<path d="M540 220 C690 220 690 152 810 152 S945 220 1100 220" opacity="0.48"/>
+</g>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="42" y="65" font-size="18" letter-spacing="3" fill="#67e8d3">PHYSICS  /  UNAM</text>
+<text x="40" y="127" font-size="40" font-weight="bold" fill="#f5faff">Alfonso Ramsés</text>
+<text x="40" y="179" font-size="40" font-weight="bold" fill="#f5faff">Umaña Domínguez</text>
+</g>
+</svg>
